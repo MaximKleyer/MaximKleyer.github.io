@@ -1,0 +1,12 @@
+{
+  "name": "maximkleyer-other-apps",
+  "private": true,
+  "description": "Side projects served under /other. Each app in src/ builds into its sibling folder here, and the build output is committed.",
+  "scripts": {
+    "build": "npm run build:gm-sim && npm run build:champions && npm run build:pocket",
+    "build:gm-sim": "npm --prefix src/gm-sim install && npm --prefix src/gm-sim run build",
+    "build:champions": "npm --prefix src/champions-speed-calc install && npm --prefix src/champions-speed-calc run build",
+    "build:pocket": "npm --prefix src/pocket-summoner install && npm --prefix src/pocket-summoner run build",
+    "test": "npm --prefix src/gm-sim test"
+  }
+}

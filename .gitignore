@@ -1,4 +1,4 @@
-# Local secrets — never commit. Copy config.example.js to config.js.
+# Local secrets — never commit.
 config.js
 
 # Dependencies
@@ -7,9 +7,8 @@ node_modules/
 # Build output
 dist/
 build/
-# NOTE: gm-sim/ is deliberately NOT ignored. gm-sim-react/vite.config.js
-# builds into ../gm-sim with base '/gm-sim/', i.e. the built app is meant
-# to be committed and served from the site root like the other pages.
+# NOTE: the built apps in other/<app>/ are deliberately NOT ignored: they
+# are committed and served as-is. Sources live in other/src/<app>/.
 
 # Environment
 .env
